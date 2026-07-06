@@ -1,0 +1,66 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Custom base layer styles - minimal, only what Tailwind can't express */
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+
+  body {
+    @apply bg-light-50 text-dark-900 font-sans;
+  }
+
+  /* Improved focus styles for accessibility */
+  *:focus-visible {
+    @apply outline-2 outline-offset-2 outline-accent-500;
+    outline-style: solid;
+  }
+
+  /* Selection styling */
+  ::selection {
+    @apply bg-primary-700/20 text-primary-900;
+  }
+}
+
+@layer components {
+  /* Smooth image loading */
+  .image-loading {
+    @apply bg-fur-200 animate-shimmer bg-[length:200%_100%];
+    background-image: linear-gradient(
+      90deg,
+      transparent 0%,
+      rgba(255, 255, 255, 0.3) 50%,
+      transparent 100%
+    );
+  }
+}
+
+@layer utilities {
+  /* Text balance for elegant headlines */
+  .text-balance {
+    text-wrap: balance;
+  }
+
+  /* Custom scrollbar - subtle, premium feel */
+  .scrollbar-premium {
+    scrollbar-width: thin;
+    scrollbar-color: theme('colors.fur.300') transparent;
+  }
+
+  .scrollbar-premium::-webkit-scrollbar {
+    width: 6px;
+  }
+
+  .scrollbar-premium::-webkit-scrollbar-track {
+    background: transparent;
+  }
+
+  .scrollbar-premium::-webkit-scrollbar-thumb {
+    background-color: theme('colors.fur.300');
+    border-radius: 3px;
+  }
+}

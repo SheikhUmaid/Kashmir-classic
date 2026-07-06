@@ -1,0 +1,666 @@
+# Classic Kashmir Goat Fur Caps Website
+## Frontend Development Tasks (Phase-wise)
+
+> Objective:
+> Build a premium landing website for handcrafted Kashmiri Goat Fur Winter Caps. Some premium variants include invisible Bluetooth headphones. The website currently does not sell products. Visitors can browse products and join the waitlist.
+
+> Styling Rule (applies to every phase):
+> Use Tailwind CSS for all styling, layout, spacing, typography, colors, and animations.
+> Do not write custom CSS files or inline styles unless something is truly impossible in Tailwind (e.g. a very specific keyframe animation, a complex masonry layout, or a browser-specific hack). In those rare cases, keep the custom CSS minimal, scoped, and clearly commented explaining why Tailwind couldn't do it.
+
+---
+
+# Phase 1 — Project Setup
+
+## Tasks
+
+- Create a React application using Vite.
+- Configure Tailwind CSS (install, configure `tailwind.config.js`, add Tailwind directives to the base stylesheet).
+- Configure project folder structure.
+- Configure React Router.
+- Create reusable component architecture styled entirely with Tailwind utility classes.
+- Configure global styles using Tailwind's `theme` extension (avoid a separate custom CSS file beyond the Tailwind base import).
+- Configure responsive typography using Tailwind's typography scale and responsive prefixes (`sm:`, `md:`, `lg:`, `xl:`).
+- Configure color palette by extending Tailwind's `theme.colors`.
+- Configure assets directory.
+- Configure fonts via Tailwind's `theme.fontFamily`.
+- Configure favicon.
+- Configure SEO meta tags.
+- Configure smooth scrolling using Tailwind's `scroll-smooth` utility.
+- Configure reusable button component using Tailwind utility classes (with variants via className composition).
+- Configure reusable section container using Tailwind utility classes.
+- Configure reusable card component using Tailwind utility classes.
+
+---
+
+# Phase 2 — Folder Structure
+
+## Tasks
+
+Create the following folders.
+
+```
+
+src/
+assets/
+images/
+icons/
+components/
+layouts/
+pages/
+sections/
+hooks/
+styles/
+utils/
+data/
+data/products.json
+
+```
+
+The `styles/` folder should contain only the minimal global stylesheet needed to import Tailwind's base/components/utilities layers, plus any rare custom CSS that Tailwind genuinely cannot express.
+
+---
+
+# Phase 3 — Website Theme
+
+## Tasks
+
+Design the website around the following style, implemented entirely with Tailwind utility classes (extend `tailwind.config.js` for custom colors, fonts, and spacing rather than writing raw CSS).
+
+- Premium luxury brand
+- Traditional Kashmiri identity
+- Elegant winter aesthetic
+- Warm colors
+- Minimalistic layout
+- Large product photography
+- Plenty of spacing
+- Soft shadows
+- Rounded corners
+- Smooth animations
+- Professional typography
+
+---
+
+# Phase 4 — Navigation Bar
+
+## Tasks
+
+Create a responsive navigation bar using Tailwind utilities (flex/grid, `sticky`, responsive breakpoints).
+
+Navigation items
+
+- Home
+- Collection
+- Bluetooth Edition
+- Craftsmanship
+- Waitlist
+
+Features
+
+- Sticky navigation
+- Mobile menu
+- Smooth scrolling
+- Active section highlight
+- CTA button
+
+CTA Button
+
+Join Waitlist
+
+---
+
+# Phase 5 — Hero Section
+
+## Tasks
+
+Design a premium hero section styled with Tailwind utilities.
+
+Include
+
+Large headline
+
+Example content
+
+Classic Kashmiri Goat Fur Winter Caps
+
+Subheading
+
+Handcrafted in Kashmir using traditional craftsmanship with a modern Bluetooth audio experience.
+
+Buttons
+
+Explore Collection
+
+Join Waitlist
+
+Background
+
+Luxury winter atmosphere
+
+Features
+
+Entrance animations
+
+Responsive layout
+
+---
+
+# Phase 6 — Featured Collection
+
+## Tasks
+
+Load products using
+
+```
+
+src/data/products.json
+
+```
+
+Do not hardcode products inside components.
+
+Each product card displays
+
+- Product Image
+- Product Name
+- Short Description
+- Material
+- Bluetooth Availability
+- Premium Badge
+- View Details Button
+
+Create reusable ProductCard component styled with Tailwind utility classes.
+
+Grid should be responsive using Tailwind's grid and breakpoint utilities.
+
+---
+
+# Phase 7 — Bluetooth Edition
+
+## Tasks
+
+Create a dedicated section styled with Tailwind utilities.
+
+Explain
+
+Invisible Bluetooth speakers integrated inside traditional goat fur caps.
+
+Display
+
+- Long battery life
+- Wireless music
+- Hidden controls
+- Hands-free calling
+- Comfortable winter wear
+
+Add premium illustrations.
+
+---
+
+# Phase 8 — Heritage Section
+
+## Tasks
+
+Create storytelling section styled with Tailwind utilities.
+
+Explain
+
+- Handmade in Kashmir
+- Traditional techniques
+- Skilled local artisans
+- Premium goat fur
+- Winter insulation
+- Cultural heritage
+
+Use alternating image and content layout (achievable with Tailwind flex direction utilities, e.g. `flex-row` / `flex-row-reverse`).
+
+---
+
+# Phase 9 — Why Choose Our Caps
+
+## Tasks
+
+Display feature cards styled with Tailwind utilities.
+
+Features
+
+Premium Goat Fur
+
+Traditional Craftsmanship
+
+Invisible Bluetooth
+
+Warm and Comfortable
+
+Luxury Finish
+
+Handmade
+
+Responsive grid using Tailwind's grid utilities.
+
+---
+
+# Phase 10 — Product Details Modal
+
+## Tasks
+
+When clicking View Details
+
+Open modal styled with Tailwind utilities.
+
+Display
+
+Large Image
+
+Product Name
+
+Description
+
+Features
+
+Materials
+
+Bluetooth Support
+
+Availability
+
+Join Waitlist button
+
+---
+
+# Phase 11 — Waitlist Section
+
+## Tasks
+
+Create premium waitlist section styled with Tailwind utilities.
+
+Fields
+
+First Name
+
+Last Name
+
+Email
+
+Phone Number
+
+Country
+
+Preferred Color
+
+Preferred Size
+
+Interested Product
+
+Message
+
+Validation
+
+Required fields
+
+Email validation
+
+Phone validation
+
+CTA Button
+
+Join Waitlist
+
+Current behavior
+
+On submit
+
+- Prevent page refresh
+- Validate form
+- Show loading state
+- Display success message
+- Store submission temporarily inside browser localStorage
+
+No backend integration.
+
+---
+
+# Phase 12 — Testimonials
+
+## Tasks
+
+Use local data.
+
+Display customer style testimonials in cards styled with Tailwind utilities.
+
+Include
+
+Name
+
+Location
+
+Review
+
+Profile Image
+
+Rating
+
+Responsive cards.
+
+---
+
+# Phase 13 — Gallery
+
+## Tasks
+
+Create masonry gallery.
+
+Display
+
+Traditional craftsmanship
+
+Goat fur texture
+
+Lifestyle photography
+
+Winter fashion
+
+Use Tailwind's `columns-*` utilities for the masonry layout where possible; only fall back to minimal custom CSS if a true masonry effect cannot be achieved with Tailwind alone.
+
+Hover animations using Tailwind's `hover:` and `transition` utilities.
+
+---
+
+# Phase 14 — FAQ
+
+## Tasks
+
+Create accordion styled with Tailwind utilities.
+
+Questions include
+
+Are these handmade?
+
+Is the Bluetooth removable?
+
+How long does the battery last?
+
+Is worldwide shipping planned?
+
+When will preorders open?
+
+Can I join the waitlist today?
+
+---
+
+# Phase 15 — Footer
+
+## Tasks
+
+Include
+
+Logo
+
+Quick Links
+
+Social Icons
+
+Email
+
+Phone
+
+Location
+
+Copyright
+
+Privacy
+
+Terms
+
+Style entirely with Tailwind utility classes.
+
+---
+
+# Phase 16 — Data Management
+
+## Tasks
+
+Store every product inside
+
+```
+
+products.json
+
+```
+
+Example fields
+
+```
+
+id
+
+name
+
+slug
+
+price
+
+description
+
+material
+
+bluetooth
+
+batteryLife
+
+color
+
+size
+
+category
+
+image
+
+gallery
+
+badge
+
+rating
+
+available
+
+features
+
+```
+
+Every product displayed throughout the application must originate from the JSON file.
+
+---
+
+# Phase 17 — Animations
+
+## Tasks
+
+Add animations for
+
+Navbar
+
+Hero
+
+Cards
+
+Gallery
+
+Modal
+
+Buttons
+
+Scroll reveal
+
+Hover interactions
+
+Loading spinner
+
+Use Tailwind's built-in `transition`, `animate-*`, and `duration-*` utilities, extending `tailwind.config.js` with custom keyframes/animations where needed. Only write raw CSS `@keyframes` if Tailwind's animation system genuinely cannot express the effect.
+
+---
+
+# Phase 18 — Responsive Design
+
+## Tasks
+
+Support
+
+Desktop
+
+Laptop
+
+Tablet
+
+Mobile
+
+Landscape
+
+Large screens
+
+Ensure, using Tailwind's responsive breakpoint prefixes (`sm:`, `md:`, `lg:`, `xl:`, `2xl:`)
+
+Responsive typography
+
+Responsive spacing
+
+Responsive images
+
+Responsive navigation
+
+Responsive cards
+
+---
+
+# Phase 19 — Accessibility
+
+## Tasks
+
+Provide
+
+Keyboard navigation
+
+ARIA labels
+
+Proper heading hierarchy
+
+Alt text
+
+Visible focus states (Tailwind's `focus:` and `focus-visible:` utilities)
+
+Color contrast compliance
+
+---
+
+# Phase 20 — Performance
+
+## Tasks
+
+Optimize
+
+Images
+
+Lazy loading
+
+Component rendering
+
+Reusable components
+
+Efficient state management
+
+Fast page loading
+
+Keep the compiled CSS bundle small by relying on Tailwind's utility classes (purged automatically via Tailwind's content configuration) instead of hand-written CSS.
+
+---
+
+# Phase 21 — Final QA
+
+## Tasks
+
+Verify
+
+Navigation
+
+Product loading
+
+JSON parsing
+
+Modal behavior
+
+Animations
+
+Responsive layouts
+
+Waitlist validation
+
+Button interactions
+
+Accessibility
+
+Cross-browser compatibility
+
+No console errors
+
+No unnecessary custom CSS — confirm styling is done via Tailwind utility classes except where explicitly justified.
+
+---
+
+# Phase 22 — Working Call To Action
+
+## Tasks
+
+Implement a fully working Join Waitlist button.
+
+Behavior
+
+- Scroll smoothly to the waitlist section from any CTA.
+- Submit the form.
+- Validate all required fields.
+- Save the submitted data to browser localStorage.
+- Display a success confirmation message.
+- Clear the form after successful submission.
+- Prevent duplicate submissions using the same email during the current browser session.
+- Keep all functionality on the frontend without a backend service.
+
+---
+
+# Phase 23 — Project Execution
+
+## Tasks
+
+Install dependencies (including Tailwind CSS and its peer dependencies).
+
+Start the development server.
+
+Verify the application loads successfully.
+
+Build the production version.
+
+Preview the production build.
+
+---
+
+# Running the Project
+
+```bash
+npm install
+```
+
+```bash
+npm run dev
+```
+
+Open the local development URL shown in the terminal.
+
+### Production Build
+
+```bash
+npm run build
+```
+
+### Preview Production Build
+
+```bash
+npm run preview
+```

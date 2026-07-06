@@ -1,0 +1,190 @@
+[
+  {
+    "id": 1,
+    "name": "Classic Walnut Brown",
+    "slug": "classic-walnut-brown",
+    "price": 149,
+    "description": "The timeless classic. Handcrafted from premium walnut-dyed goat fur, this cap embodies the rich wood carving traditions of Kashmir. Each piece is meticulously stitched by master artisans using techniques passed down through generations.",
+    "shortDescription": "Timeless walnut-brown cap with traditional Kashmiri craftsmanship.",
+    "material": "Premium Goat Fur, Walnut Dye",
+    "bluetooth": false,
+    "batteryLife": null,
+    "colors": ["Walnut Brown", "Charcoal Black", "Cream White"],
+    "sizes": ["S", "M", "L", "XL"],
+    "category": "classic",
+    "image": "https://images.unsplash.com/photo-1591047139829-d91aecb6caea?w=800&q=80",
+    "gallery": [
+      "https://images.unsplash.com/photo-1591047139829-d91aecb6caea?w=600&q=80",
+      "https://images.unsplash.com/photo-1591047139829-d91aecb6caea?w=600&q=80",
+      "https://images.unsplash.com/photo-1591047139829-d91aecb6caea?w=600&q=80"
+    ],
+    "badge": "Best Seller",
+    "rating": 4.8,
+    "available": true,
+    "features": [
+      "Hand-stitched by master artisans",
+      "Premium walnut-dyed goat fur",
+      "Natural winter insulation",
+      "Traditional Kashmiri design",
+      "Soft inner lining",
+      "Durable construction"
+    ]
+  },
+  {
+    "id": 2,
+    "name": "Bluetooth Edition - Charcoal",
+    "slug": "bluetooth-edition-charcoal",
+    "price": 249,
+    "description": "Where tradition meets innovation. Our signature Bluetooth Edition features invisible wireless speakers seamlessly integrated into handcrafted goat fur. Experience crystal-clear audio while staying warm in the coldest winters.",
+    "shortDescription": "Premium goat fur cap with invisible Bluetooth speakers.",
+    "material": "Premium Goat Fur, Bluetooth 5.3 Module",
+    "bluetooth": true,
+    "batteryLife": "12 hours",
+    "colors": ["Charcoal Black", "Walnut Brown", "Deep Burgundy"],
+    "sizes": ["M", "L", "XL"],
+    "category": "bluetooth",
+    "image": "https://images.unsplash.com/photo-1576871337632-b9aef4c17ab9?w=800&q=80",
+    "gallery": [
+      "https://images.unsplash.com/photo-1576871337632-b9aef4c17ab9?w=600&q=80",
+      "https://images.unsplash.com/photo-1576871337632-b9aef4c17ab9?w=600&q=80",
+      "https://images.unsplash.com/photo-1576871337632-b9aef4c17ab9?w=600&q=80"
+    ],
+    "badge": "Premium",
+    "rating": 4.9,
+    "available": true,
+    "features": [
+      "Invisible Bluetooth 5.3 speakers",
+      "12-hour battery life",
+      "Hidden touch controls",
+      "Hands-free calling",
+      "Premium goat fur construction",
+      "Wireless range: 30ft",
+      "USB-C charging"
+    ]
+  },
+  {
+    "id": 3,
+    "name": "Heritage Edition - Cream",
+    "slug": "heritage-edition-cream",
+    "price": 179,
+    "description": "Inspired by the snow-capped mountains of Kashmir, this cream-colored masterpiece represents purity and elegance. Each cap requires over 40 hours of meticulous handcrafting by our most experienced artisans.",
+    "shortDescription": "Pure cream cap inspired by Kashmir's snow-capped peaks.",
+    "material": "Premium Goat Fur, Natural Dye",
+    "bluetooth": false,
+    "batteryLife": null,
+    "colors": ["Cream White", "Walnut Brown"],
+    "sizes": ["S", "M", "L", "XL"],
+    "category": "heritage",
+    "image": "https://images.unsplash.com/photo-1591047139829-d91aecb6caea?w=800&q=80",
+    "gallery": [
+      "https://images.unsplash.com/photo-1591047139829-d91aecb6caea?w=600&q=80",
+      "https://images.unsplash.com/photo-1591047139829-d91aecb6caea?w=600&q=80",
+      "https://images.unsplash.com/photo-1591047139829-d91aecb6caea?w=600&q=80"
+    ],
+    "badge": "Artisan Pick",
+    "rating": 4.7,
+    "available": true,
+    "features": [
+      "40+ hours of handcrafting",
+      "Natural cream dye from local herbs",
+      "Extra-soft inner lining",
+      "Reinforced stitching",
+      "Traditional Kashmiri embroidery",
+      "Limited edition"
+    ]
+  },
+  {
+    "id": 4,
+    "name": "Bluetooth Edition - Burgundy",
+    "slug": "bluetooth-edition-burgundy",
+    "price": 269,
+    "description": "Make a statement with deep burgundy luxury. This Bluetooth Edition combines rich wine-colored goat fur with state-of-the-art audio technology. The deep hue is achieved through traditional Kashmiri dyeing techniques using natural ingredients.",
+    "shortDescription": "Luxury burgundy cap with integrated Bluetooth audio.",
+    "material": "Premium Goat Fur, Bluetooth 5.3 Module",
+    "bluetooth": true,
+    "batteryLife": "12 hours",
+    "colors": ["Deep Burgundy", "Charcoal Black"],
+    "sizes": ["M", "L", "XL"],
+    "category": "bluetooth",
+    "image": "https://images.unsplash.com/photo-1576871337632-b9aef4c17ab9?w=800&q=80",
+    "gallery": [
+      "https://images.unsplash.com/photo-1576871337632-b9aef4c17ab9?w=600&q=80",
+      "https://images.unsplash.com/photo-1576871337632-b9aef4c17ab9?w=600&q=80",
+      "https://images.unsplash.com/photo-1576871337632-b9aef4c17ab9?w=600&q=80"
+    ],
+    "badge": "Premium",
+    "rating": 4.9,
+    "available": true,
+    "features": [
+      "Invisible Bluetooth 5.3 speakers",
+      "12-hour battery life",
+      "Hidden touch controls",
+      "Natural burgundy dye",
+      "Premium goat fur",
+      "USB-C charging",
+      "Hands-free calling"
+    ]
+  },
+  {
+    "id": 5,
+    "name": "Classic Charcoal Black",
+    "slug": "classic-charcoal-black",
+    "price": 139,
+    "description": "Understated elegance in deep charcoal. This classic cap is a wardrobe essential for those who appreciate timeless style. The rich black fur is carefully selected and hand-processed for unmatched softness and durability.",
+    "shortDescription": "Essential charcoal black cap for everyday luxury.",
+    "material": "Premium Goat Fur, Natural Dye",
+    "bluetooth": false,
+    "batteryLife": null,
+    "colors": ["Charcoal Black"],
+    "sizes": ["S", "M", "L", "XL"],
+    "category": "classic",
+    "image": "https://images.unsplash.com/photo-1591047139829-d91aecb6caea?w=800&q=80",
+    "gallery": [
+      "https://images.unsplash.com/photo-1591047139829-d91aecb6caea?w=600&q=80",
+      "https://images.unsplash.com/photo-1591047139829-d91aecb6caea?w=600&q=80",
+      "https://images.unsplash.com/photo-1591047139829-d91aecb6caea?w=600&q=80"
+    ],
+    "badge": null,
+    "rating": 4.6,
+    "available": true,
+    "features": [
+      "Hand-selected charcoal goat fur",
+      "Traditional hand-stitching",
+      "Natural insulation",
+      "Soft inner lining",
+      "Versatile everyday design"
+    ]
+  },
+  {
+    "id": 6,
+    "name": "Heritage Edition - Walnut",
+    "slug": "heritage-edition-walnut",
+    "price": 199,
+    "description": "The crown jewel of our Heritage collection. Each cap features intricate hand embroidery inspired by traditional Kashmiri motifs, taking over 60 hours to complete. The walnut-dyed fur captures the essence of Kashmir's ancient walnut forests.",
+    "shortDescription": "Exquisite walnut cap with traditional Kashmiri embroidery.",
+    "material": "Premium Goat Fur, Walnut Dye, Silk Thread",
+    "bluetooth": false,
+    "batteryLife": null,
+    "colors": ["Walnut Brown"],
+    "sizes": ["M", "L"],
+    "category": "heritage",
+    "image": "https://images.unsplash.com/photo-1591047139829-d91aecb6caea?w=800&q=80",
+    "gallery": [
+      "https://images.unsplash.com/photo-1591047139829-d91aecb6caea?w=600&q=80",
+      "https://images.unsplash.com/photo-1591047139829-d91aecb6caea?w=600&q=80",
+      "https://images.unsplash.com/photo-1591047139829-d91aecb6caea?w=600&q=80"
+    ],
+    "badge": "Masterpiece",
+    "rating": 5.0,
+    "available": true,
+    "features": [
+      "60+ hours of artisan work",
+      "Intricate hand embroidery",
+      "Traditional Kashmiri motifs",
+      "Premium walnut-dyed fur",
+      "Silk thread detailing",
+      "Numbered limited edition",
+      "Certificate of authenticity"
+    ]
+  }
+]
