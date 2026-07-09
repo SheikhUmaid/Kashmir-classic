@@ -7,7 +7,7 @@ import Button from '../components/Button';
 const faqItems = [
   {
     question: 'Are these caps handmade?',
-    answer: 'Yes, every Classic Kashmir cap is entirely handmade by skilled artisans in the Kashmir Valley. Each cap undergoes a meticulous process of fur selection, dyeing, cutting, stitching, and finishing — all done by hand using techniques perfected over generations.',
+    answer: 'Yes, every KASHFUR cap is entirely handmade by skilled artisans in the Kashmir Valley. Each cap undergoes a meticulous process of fur selection, dyeing, cutting, stitching, and finishing — all done by hand using techniques perfected over generations.',
   },
   {
     question: 'Is the Bluetooth removable?',
@@ -39,13 +39,13 @@ export default function FAQSection() {
           {/* Section Header */}
           <ScrollReveal animation="up">
             <div className="text-center mb-12 lg:mb-16">
-              <span className="text-caption text-accent-600 tracking-[0.25em] uppercase block mb-4">
+              <span className="text-caption text-accent-700 tracking-[0.25em] uppercase block mb-4">
                 FAQ
               </span>
-              <h2 className="font-serif text-heading-lg md:text-heading-xl text-primary-900 mb-4 text-balance">
+              <h2 className="font-serif text-heading-lg md:text-display-md text-primary-900 mb-4 text-balance">
                 Frequently Asked Questions
               </h2>
-              <p className="text-body-md text-fur-600 leading-relaxed">
+              <p className="text-body-md text-fur-700 leading-relaxed">
                 Everything you need to know about our caps and waitlist.
               </p>
             </div>
@@ -62,7 +62,7 @@ export default function FAQSection() {
               <h3 className="font-serif text-heading-sm text-primary-800 mb-2">
                 Still have questions?
               </h3>
-              <p className="text-body-md text-fur-600 mb-6">
+              <p className="text-body-md text-fur-700 mb-6">
                 Feel free to reach out to us directly.
               </p>
               <Link to="/waitlist">

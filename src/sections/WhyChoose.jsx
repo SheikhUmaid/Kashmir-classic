@@ -68,7 +68,7 @@ export default function WhyChoose() {
             <span className="text-caption text-accent-700 tracking-[0.25em] uppercase block mb-4">
               Why Choose Our Caps
             </span>
-            <h2 className="font-serif text-heading-lg md:text-heading-xl text-primary-900 mb-4 text-balance">
+            <h2 className="font-serif text-heading-lg md:text-display-md text-primary-900 mb-4 text-balance">
               Crafted for Those Who Appreciate Excellence
             </h2>
             <p className="max-w-2xl mx-auto text-body-md text-fur-700 leading-relaxed">

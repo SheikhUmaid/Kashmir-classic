@@ -16,7 +16,7 @@ export default function CTASection() {
           <span className="text-caption text-accent-400 tracking-[0.3em] uppercase block mb-6">
             Limited Edition
           </span>
-          <h2 className="font-serif text-heading-lg md:text-heading-xl text-light-50 mb-6 text-balance">
+          <h2 className="font-serif text-heading-lg md:text-display-md text-light-50 mb-6 text-balance">
             Ready to Experience the Warmth of Kashmiri Craftsmanship?
           </h2>
           <p className="max-w-2xl mx-auto text-body-lg text-fur-300 mb-10 leading-relaxed">

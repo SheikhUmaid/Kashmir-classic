@@ -1,5 +1,6 @@
 import { Link } from 'react-router-dom';
 import { cn } from '../utils/helpers';
+import Logo from './Logo';
 
 const quickLinks = [
   { label: 'Collection', href: '/collection' },
@@ -59,12 +60,12 @@ export default function Footer() {
           {/* Brand */}
           <div className="lg:col-span-1">
             <Link to="/" className="flex items-center gap-3 mb-6 group">
-              <div className="w-12 h-12 rounded-full bg-primary-600 flex items-center justify-center transition-transform duration-300 group-hover:scale-105">
-                <span className="text-accent-400 font-serif text-xl font-bold">K</span>
+              <div className="h-16 w-16 transition-transform duration-300 group-hover:scale-105">
+                <Logo dark />
               </div>
               <div>
                 <span className="font-serif text-heading-sm text-light-50 block leading-tight">
-                  Classic Kashmir
+                  KASHFUR
                 </span>
                 <span className="text-caption text-fur-400 tracking-widest uppercase">
                   Winter Caps
@@ -72,7 +73,7 @@ export default function Footer() {
               </div>
             </Link>
             <p className="text-body-sm text-fur-300 leading-relaxed mb-6">
-              Handcrafted in Kashmir using traditional craftsmanship passed down through generations. 
+              Handcrafted in Kashmir using traditional craftsmanship passed down through generations.
               Premium goat fur winter caps with modern innovation.
             </p>
             {/* Social Links */}
@@ -117,7 +118,7 @@ export default function Footer() {
                 <svg className="w-5 h-5 text-accent-500 flex-shrink-0 mt-0.5" fill="none" viewBox="0 0 24 24" stroke="currentColor">
                   <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={1.5} d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z" />
                 </svg>
-                <span>hello@classickashmir.com</span>
+                <span>hello@kashfur.com</span>
               </li>
               <li className="flex items-start gap-3">
                 <svg className="w-5 h-5 text-accent-500 flex-shrink-0 mt-0.5" fill="none" viewBox="0 0 24 24" stroke="currentColor">
@@ -164,7 +165,7 @@ export default function Footer() {
         <div className="max-w-7xl mx-auto px-6 lg:px-8 py-6">
           <div className="flex flex-col md:flex-row items-center justify-between gap-4">
             <p className="text-caption text-fur-400">
-              &copy; {new Date().getFullYear()} Classic Kashmir. All rights reserved.
+              &copy; {new Date().getFullYear()} KASHFUR. All rights reserved.
             </p>
             <div className="flex items-center gap-6">
               <a href="#" className="text-caption text-fur-400 hover:text-accent-400 transition-colors duration-200">

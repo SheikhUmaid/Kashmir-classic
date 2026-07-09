@@ -1,19 +1,97 @@
 import { Link } from 'react-router-dom';
+import { useRef, useEffect, useState } from 'react';
 import Button from '../components/Button';
 import ScrollReveal from '../components/ScrollReveal';
 
 export default function Hero() {
+  const videoRef = useRef(null);
+  const sectionRef = useRef(null);
+  const [scrollProgress, setScrollProgress] = useState(0);
+
+  useEffect(() => {
+    const handleScroll = () => {
+      if (!sectionRef.current) return;
+      const rect = sectionRef.current.getBoundingClientRect();
+      const windowHeight = window.innerHeight;
+      // Calculate how far the section has been scrolled (0 = at top, 1 = fully scrolled past)
+      const offset = Math.max(0, Math.min(1, (windowHeight - rect.top) / (windowHeight + rect.height)));
+      setScrollProgress(offset);
+    };
+
+    window.addEventListener('scroll', handleScroll, { passive: true });
+    handleScroll();
+    return () => window.removeEventListener('scroll', handleScroll);
+  }, []);
+
+  // Parallax scale based on scroll (subtle zoom-out as user scrolls down)
+  const videoScale = 1 + scrollProgress * 0.08;
+  const videoOpacity = Math.max(0.4, 1 - scrollProgress * 0.6);
+  const frameBorderWidth = Math.max(4, 24 - scrollProgress * 20);
+
   return (
-    <section className="relative min-h-screen flex items-center justify-center overflow-hidden bg-dark-900">
+    <section
+      ref={sectionRef}
+      className="relative min-h-screen flex items-center justify-center overflow-hidden bg-dark-900"
+    >
       {/* Background layer */}
       <div className="absolute inset-0">
         <div className="absolute inset-0 bg-gradient-to-b from-dark-900/60 via-dark-900/40 to-dark-900/80 z-10" />
+
+        {/* Video Background with Frame Scroll Effect
+             =============================================
+             🎥 VIDEO FILE PLACEMENT:
+             Place your video file at:  /public/videos/hero-bg.mp4
+             Supported formats: .mp4, .webm, .mov
+             Recommended: 1920x1080, compressed, muted, loop-ready
+             ============================================= */}
         <div
-          className="absolute inset-0 bg-cover bg-center bg-no-repeat scale-105"
+          className="absolute inset-0 transition-all duration-200 ease-out will-change-transform"
           style={{
-            backgroundImage: `url('https://images.unsplash.com/photo-1591047139829-d91aecb6caea?w=1920&q=80')`,
+            transform: `scale(${videoScale})`,
+            opacity: videoOpacity,
+          }}
+        >
+          <video
+            ref={videoRef}
+            className="w-full h-full object-cover"
+            autoPlay
+            muted
+            loop
+            playsInline
+            poster="https://images.unsplash.com/photo-1591047139829-d91aecb6caea?w=1920&q=80"
+          >
+            {/* Default video source — replace with your file */}
+            <source src="/videos/hero-bg.mp4" type="video/mp4" />
+            Your browser does not support the video tag.
+          </video>
+        </div>
+
+        {/* Video Frame Border Effect — thick border that shrinks on scroll */}
+        <div
+          className="absolute inset-0 z-15 pointer-events-none transition-all duration-200 ease-out"
+          style={{
+            borderWidth: `${frameBorderWidth}px`,
+            borderColor: 'rgba(255, 255, 255, 0.04)',
+            boxShadow: `inset 0 0 ${60 - scrollProgress * 40}px rgba(0, 0, 0, 0.5)`,
           }}
         />
+
+        {/* Film reel sprocket holes — top & bottom frame lines */}
+        <div
+          className="absolute left-0 right-0 h-2 z-15 pointer-events-none opacity-[0.07]"
+          style={{
+            top: `${frameBorderWidth}px`,
+            background: 'repeating-linear-gradient(90deg, transparent, transparent 8px, rgba(255,255,255,0.4) 8px, rgba(255,255,255,0.4) 12px)',
+          }}
+        />
+        <div
+          className="absolute left-0 right-0 h-2 z-15 pointer-events-none opacity-[0.07]"
+          style={{
+            bottom: `${frameBorderWidth}px`,
+            background: 'repeating-linear-gradient(90deg, transparent, transparent 8px, rgba(255,255,255,0.4) 8px, rgba(255,255,255,0.4) 12px)',
+          }}
+        />
+
         {/* Subtle pattern overlay */}
         <div className="absolute inset-0 opacity-[0.03] z-20"
           style={{
@@ -36,7 +114,7 @@ export default function Hero() {
 
         <ScrollReveal animation="up" delay={300}>
           <h1 className="font-serif text-display-lg md:text-display-xl text-light-50 mb-6 text-balance leading-tight">
-            Classic Kashmiri
+            KASHFUR
             <br />
             <span className="text-accent-400">Goat Fur Winter Caps</span>
           </h1>

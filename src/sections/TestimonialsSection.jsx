@@ -38,7 +38,7 @@ function StarRating({ rating }) {
       {[...Array(5)].map((_, i) => (
         <svg
           key={i}
-          className={`w-4 h-4 ${i < rating ? 'text-accent-500' : 'text-fur-200'}`}
+          className={`w-4 h-4 ${i < rating ? 'text-accent-600' : 'text-fur-300'}`}
           fill="currentColor"
           viewBox="0 0 20 20"
         >
@@ -59,11 +59,11 @@ export default function TestimonialsSection() {
             <span className="text-caption text-accent-600 tracking-[0.25em] uppercase block mb-4">
               Testimonials
             </span>
-            <h2 className="font-serif text-heading-lg md:text-heading-xl text-primary-900 mb-4 text-balance">
+            <h2 className="font-serif text-heading-lg md:text-display-md text-primary-900 mb-4 text-balance">
               Loved by Discerning Customers
             </h2>
             <p className="max-w-2xl mx-auto text-body-md text-fur-600 leading-relaxed">
-              Hear from those who have experienced the warmth and luxury of Classic Kashmir caps.
+              Hear from those who have experienced the warmth and luxury of KASHFUR caps.
             </p>
           </div>
         </ScrollReveal>
@@ -92,7 +92,7 @@ export default function TestimonialsSection() {
                   </div>
                 </div>
                 <StarRating rating={testimonial.rating} />
-                <p className="mt-4 text-body-md text-fur-600 leading-relaxed italic">
+                <p className="mt-4 text-body-md text-fur-700 leading-relaxed italic">
                   &ldquo;{testimonial.review}&rdquo;
                 </p>
               </div>

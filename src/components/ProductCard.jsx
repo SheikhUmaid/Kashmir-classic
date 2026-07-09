@@ -69,16 +69,16 @@ export default function ProductCard({ product, onViewDetails }) {
         <h3 className="font-serif text-heading-sm text-primary-800 group-hover:text-primary-700 transition-colors duration-300">
           {product.name}
         </h3>
-        <p className="text-body-sm text-fur-600 line-clamp-2">
+        <p className="text-body-sm text-fur-700 line-clamp-2">
           {product.shortDescription}
         </p>
 
-        <div className="flex items-center gap-3 text-caption text-fur-500 uppercase tracking-wider">
+        <div className="flex items-center gap-3 text-caption text-fur-600 uppercase tracking-wider">
           <span>{product.material.split(',')[0]}</span>
           {product.bluetooth && (
             <>
               <span className="w-1 h-1 rounded-full bg-fur-300" />
-              <span className="text-accent-600">{product.batteryLife} battery</span>
+              <span className="text-accent-700">{product.batteryLife} battery</span>
             </>
           )}
         </div>

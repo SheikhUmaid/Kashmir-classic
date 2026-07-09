@@ -7,7 +7,7 @@ import { Link } from 'react-router-dom';
 const faqItems = [
   {
     question: 'Are these caps handmade?',
-    answer: 'Yes, every Classic Kashmir cap is entirely handmade by skilled artisans in the Kashmir Valley. Each cap undergoes a meticulous process of fur selection, dyeing, cutting, stitching, and finishing — all done by hand using techniques perfected over generations. A single cap can take 40-60 hours to complete depending on the complexity of the design.',
+    answer: 'Yes, every KASHFUR cap is entirely handmade by skilled artisans in the Kashmir Valley. Each cap undergoes a meticulous process of fur selection, dyeing, cutting, stitching, and finishing — all done by hand using techniques perfected over generations. A single cap can take 40-60 hours to complete depending on the complexity of the design.',
   },
   {
     question: 'Is the Bluetooth removable?',
@@ -51,13 +51,13 @@ export default function FAQPage() {
         <div className="max-w-7xl mx-auto px-6 lg:px-8">
           <ScrollReveal animation="up">
             <div className="text-center max-w-3xl mx-auto">
-              <span className="text-caption text-accent-600 tracking-[0.3em] uppercase block mb-4">
+              <span className="text-caption text-accent-700 tracking-[0.3em] uppercase block mb-4">
                 FAQ
               </span>
-              <h1 className="font-serif text-heading-lg md:text-heading-xl text-primary-900 mb-6 text-balance">
+              <h1 className="font-serif text-heading-lg md:text-display-md text-primary-900 mb-6 text-balance">
                 Frequently Asked Questions
               </h1>
-              <p className="text-body-lg text-fur-600 leading-relaxed">
+              <p className="text-body-lg text-fur-700 leading-relaxed">
                 Everything you need to know about our caps, craftsmanship, and waitlist.
               </p>
             </div>
@@ -75,7 +75,7 @@ export default function FAQPage() {
           <ScrollReveal animation="up" delay={200}>
             <div className="text-center mt-12 p-8 rounded-gentle bg-primary-50/50 border border-primary-100">
               <h3 className="font-serif text-heading-sm text-primary-800 mb-2">Still have questions?</h3>
-              <p className="text-body-md text-fur-600 mb-6">We\'d love to hear from you. Reach out and we\'ll get back to you promptly.</p>
+              <p className="text-body-md text-fur-700 mb-6">We\'d love to hear from you. Reach out and we\'ll get back to you promptly.</p>
               <Link to="/waitlist">
                 <Button variant="primary" size="md">Contact Us</Button>
               </Link>

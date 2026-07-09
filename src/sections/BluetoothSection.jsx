@@ -67,7 +67,7 @@ export default function BluetoothSection() {
             <span className="text-caption text-accent-400 tracking-[0.25em] uppercase block mb-4">
               Bluetooth Edition
             </span>
-            <h2 className="font-serif text-heading-lg md:text-heading-xl text-light-50 mb-4 text-balance">
+            <h2 className="font-serif text-heading-lg md:text-display-md text-light-50 mb-4 text-balance">
               Tradition Meets Technology
             </h2>
             <p className="max-w-2xl mx-auto text-body-md text-fur-300 leading-relaxed">

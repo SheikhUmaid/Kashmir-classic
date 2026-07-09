@@ -32,11 +32,11 @@ export default function Gallery() {
               <span className="text-caption text-accent-400 tracking-[0.3em] uppercase block mb-4">
                 Gallery
               </span>
-              <h1 className="font-serif text-heading-lg md:text-heading-xl text-light-50 mb-6 text-balance">
+              <h1 className="font-serif text-heading-lg md:text-display-md text-light-50 mb-6 text-balance">
                 A Visual Journey Through Kashmir
               </h1>
               <p className="text-body-lg text-fur-300 leading-relaxed">
-                Explore the beauty, craftsmanship, and inspiration behind every Classic Kashmir cap through our curated visual collection.
+                Explore the beauty, craftsmanship, and inspiration behind every KASHFUR cap through our curated visual collection.
               </p>
             </div>
           </ScrollReveal>

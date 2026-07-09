@@ -19,13 +19,13 @@ export default function FeaturedCollection({ limit = 3 }) {
           {/* Section Header */}
           <ScrollReveal animation="up">
             <div className="text-center mb-16 lg:mb-20">
-              <span className="text-caption text-accent-600 tracking-[0.25em] uppercase block mb-4">
+              <span className="text-caption text-accent-700 tracking-[0.25em] uppercase block mb-4">
                 Featured Collection
               </span>
-              <h2 className="font-serif text-heading-lg md:text-heading-xl text-primary-900 mb-4 text-balance">
+              <h2 className="font-serif text-heading-lg md:text-display-md text-primary-900 mb-4 text-balance">
                 Crafted by Nature, Warmed by Tradition
               </h2>
-              <p className="max-w-2xl mx-auto text-body-md text-fur-600 leading-relaxed">
+              <p className="max-w-2xl mx-auto text-body-md text-fur-700 leading-relaxed">
                 Each cap is a masterpiece of Kashmiri craftsmanship, hand-selected for exceptional quality and timeless elegance.
               </p>
             </div>

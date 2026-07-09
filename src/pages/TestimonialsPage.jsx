@@ -54,7 +54,7 @@ function StarRating({ rating }) {
       {[...Array(5)].map((_, i) => (
         <svg
           key={i}
-          className={`w-4 h-4 ${i < rating ? 'text-accent-500' : 'text-fur-200'}`}
+          className={`w-4 h-4 ${i < rating ? 'text-accent-600' : 'text-fur-300'}`}
           fill="currentColor"
           viewBox="0 0 20 20"
         >
@@ -76,12 +76,12 @@ export default function TestimonialsPage() {
               <span className="text-caption text-accent-600 tracking-[0.3em] uppercase block mb-4">
                 Testimonials
               </span>
-              <h1 className="font-serif text-heading-lg md:text-heading-xl text-primary-900 mb-6 text-balance">
+              <h1 className="font-serif text-heading-lg md:text-display-md text-primary-900 mb-6 text-balance">
                 What Our Customers Say
               </h1>
               <p className="text-body-lg text-fur-600 leading-relaxed">
-                Hear from our community of discerning customers who have experienced the warmth, 
-                craftsmanship, and innovation of Classic Kashmir caps.
+                Hear from our community of discerning customers who have experienced the warmth,
+                craftsmanship, and innovation of KASHFUR caps.
               </p>
             </div>
           </ScrollReveal>
@@ -105,7 +105,7 @@ export default function TestimonialsPage() {
                     </div>
                   </div>
                   <StarRating rating={testimonial.rating} />
-                  <p className="mt-4 text-body-md text-fur-600 leading-relaxed italic flex-1">
+                  <p className="mt-4 text-body-md text-fur-700 leading-relaxed italic flex-1">
                     &ldquo;{testimonial.review}&rdquo;
                   </p>
                 </div>
@@ -121,7 +121,7 @@ export default function TestimonialsPage() {
           <div className="max-w-3xl mx-auto text-center">
             <h2 className="font-serif text-heading-lg text-light-50 mb-4">Experience the Difference</h2>
             <p className="text-body-lg text-fur-300 mb-8">
-              Join our waitlist and be among the first to experience Classic Kashmir craftsmanship.
+              Join our waitlist and be among the first to experience KASHFUR craftsmanship.
             </p>
             <Link to="/waitlist">
               <Button variant="accent" size="lg">Join Waitlist</Button>

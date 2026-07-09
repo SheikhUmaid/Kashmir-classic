@@ -27,7 +27,7 @@ const timeline = [
   {
     era: 'Innovation Era',
     period: 'Present Day',
-    description: 'Classic Kashmir combines centuries-old craftsmanship with modern innovation, introducing Bluetooth technology while honoring traditional methods and supporting local artisan communities.',
+    description: 'KASHFUR combines centuries-old craftsmanship with modern innovation, introducing Bluetooth technology while honoring traditional methods and supporting local artisan communities.',
   },
 ];
 
@@ -62,7 +62,7 @@ export default function Heritage() {
               <span className="text-caption text-accent-400 tracking-[0.3em] uppercase block mb-4">
                 Heritage
               </span>
-              <h1 className="font-serif text-heading-lg md:text-heading-xl text-light-50 mb-6 text-balance">
+              <h1 className="font-serif text-heading-lg md:text-display-md text-light-50 mb-6 text-balance">
                 A Legacy Woven Through Time
               </h1>
               <p className="text-body-lg text-fur-300 leading-relaxed">
@@ -89,11 +89,11 @@ export default function Heritage() {
                   <div className="w-2 h-2 rounded-full bg-primary-600" />
                 </div>
                 <div className="bg-white p-6 lg:p-8 rounded-gentle shadow-soft border border-fur-100">
-                  <span className="text-caption text-accent-600 uppercase tracking-wider font-medium">
+                  <span className="text-caption text-accent-700 uppercase tracking-wider font-medium">
                     {item.period}
                   </span>
                   <h3 className="font-serif text-heading-md text-primary-800 mt-2 mb-3">{item.era}</h3>
-                  <p className="text-body-md text-fur-600 leading-relaxed">{item.description}</p>
+                  <p className="text-body-md text-fur-700 leading-relaxed">{item.description}</p>
                 </div>
               </div>
             </ScrollReveal>
@@ -107,7 +107,7 @@ export default function Heritage() {
           <ScrollReveal animation="up">
             <div className="text-center mb-16">
               <h2 className="font-serif text-heading-lg text-primary-900 mb-4">Our Values</h2>
-              <p className="max-w-2xl mx-auto text-body-md text-fur-600">
+              <p className="max-w-2xl mx-auto text-body-md text-fur-700">
                 Guided by principles that honor our heritage while embracing the future.
               </p>
             </div>
@@ -118,7 +118,7 @@ export default function Heritage() {
               <ScrollReveal key={value.title} animation="up" delay={index * 80}>
                 <div className="p-6 lg:p-8 rounded-gentle bg-white shadow-soft hover:shadow-elegant transition-all duration-500 text-center">
                   <h3 className="font-serif text-heading-sm text-primary-800 mb-3">{value.title}</h3>
-                  <p className="text-body-sm text-fur-600">{value.description}</p>
+                  <p className="text-body-sm text-fur-700">{value.description}</p>
                 </div>
               </ScrollReveal>
             ))}

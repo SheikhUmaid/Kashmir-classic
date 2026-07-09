@@ -94,13 +94,13 @@ export default function WaitlistSection() {
           {/* Section Header */}
           <ScrollReveal animation="up">
             <div className="text-center mb-12 lg:mb-16">
-              <span className="text-caption text-accent-600 tracking-[0.25em] uppercase block mb-4">
+              <span className="text-caption text-accent-700 tracking-[0.25em] uppercase block mb-4">
                 Join the Waitlist
               </span>
-              <h2 className="font-serif text-heading-lg md:text-heading-xl text-primary-900 mb-4 text-balance">
+              <h2 className="font-serif text-heading-lg md:text-display-md text-primary-900 mb-4 text-balance">
                 Be the First to Experience Luxury
               </h2>
-              <p className="text-body-md text-fur-600 leading-relaxed">
+              <p className="text-body-md text-fur-700 leading-relaxed">
                 Sign up for early access to our collections, exclusive previews, and a special launch discount.
               </p>
             </div>
@@ -119,7 +119,7 @@ export default function WaitlistSection() {
                   You're on the list!
                 </h3>
                 <p className="text-body-md text-green-600">
-                  Thank you for joining the Classic Kashmir waitlist. We'll keep you updated on our launch.
+                  Thank you for joining the KASHFUR waitlist. We'll keep you updated on our launch.
                 </p>
               </div>
             </ScrollReveal>

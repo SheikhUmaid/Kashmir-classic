@@ -1,4 +1,4 @@
-# Classic Kashmir Goat Fur Caps
+# KASHFUR Goat Fur Caps
 ## style.mdx
 
 > **Project Vision**
@@ -95,34 +95,103 @@ Avoid
 
 ## Tasks
 
-Typography must become part of the luxury experience.
+Typography must become part of the luxury experience. Every text element should feel intentional, refined, and editorially driven — inspired by the clarity and hierarchy of Apple's design language, while staying rooted in Kashmiri warmth.
 
-Create a hierarchy for
+## Font Selection
 
-- Hero headlines
-- Section titles
-- Product names
-- Descriptions
-- Navigation
-- Buttons
-- Captions
-- Testimonials
-- Form labels
+- **Serif (Cormorant Garamond)**: Used exclusively for headings, display text, and brand elements. Its elegant, refined proportions convey heritage and luxury. Weights: 300, 400, 500, 600, 700.
+- **Sans-serif (Inter)**: Used for body text, navigation, buttons, captions, and UI elements. Clean, highly readable, and neutral. Weights: 300, 400, 500, 600, 700.
+- Both fonts are loaded via Google Fonts with `font-display: swap` for optimal perceived performance.
+- Preconnect hints are set for both `fonts.googleapis.com` and `fonts.gstatic.com`.
+- A `preload` hint is set for the font stylesheet to prioritize early loading.
 
-Maintain
+## Font Weight Guidelines
 
-- Excellent readability
-- Consistent line heights
-- Elegant spacing
-- Balanced font weights
-- Premium proportions
+Weight is the primary tool for establishing hierarchy — NOT size or color.
 
-Avoid
+| Role | Font | Weight | Usage |
+|------|------|--------|-------|
+| Display / Hero | Serif | 400 (Regular) | Large dramatic headlines — let the size and letter-spacing do the work |
+| Section Headings | Serif | 600 (Semibold) | All `text-heading-*` elements for deliberate emphasis |
+| Card / Product Titles | Serif | 600 (Semibold) | Maintains consistency with section headings |
+| Body Text | Sans | 400 (Regular) | Primary reading experience |
+| Body Text (emphasis) | Sans | 500 (Medium) | For highlighted phrases or lead paragraphs |
+| Navigation | Sans | 500 (Medium) | Links and nav items |
+| Buttons | Sans | 500–600 (Medium/Semibold) | Depends on button variant — see Button component |
+| Captions / Labels | Sans | 500 (Medium) | Meta text, form labels, badges |
+| Stat Numbers | Serif | 700 (Bold) | Large display numbers (e.g. "50+ Years") |
 
-- Oversized body text
-- Tiny captions
-- Random font changes
-- Decorative fonts
+**Constraint**: Use at most 3 distinct weights on any single screen for a cohesive, calm visual experience.
+
+## Type Scale
+
+Refined modular scale with ~1.25–1.333 ratio between steps. Larger jumps between sizes create clearer hierarchy and eliminate ambiguous intermediate steps.
+
+### Display — Hero-level typography (serif, dramatic, generous)
+
+| Token | Size | Line-Height | Letter-Spacing | Use Case |
+|-------|------|-------------|----------------|----------|
+| `text-display-xl` | 6rem (96px) | 0.95 | -0.03em | Hero headline (desktop) — most dramatic text on the page |
+| `text-display-lg` | 4.5rem (72px) | 1.0 | -0.03em | Hero headline (mobile) — also used for large standalone numbers |
+| `text-display-md` | 3.5rem (56px) | 1.05 | -0.02em | Page headers, large stat numbers, step numbers |
+
+### Heading — Section-level typography (serif, structured, deliberate)
+
+| Token | Size | Line-Height | Letter-Spacing | Use Case |
+|-------|------|-------------|----------------|----------|
+| `text-heading-xl` | 3rem (48px) | 1.1 | -0.02em | Major section headers on desktop |
+| `text-heading-lg` | 2.25rem (36px) | 1.15 | -0.01em | Standard section headers |
+| `text-heading-md` | 1.75rem (28px) | 1.25 | -0.01em | Card titles, product names, subsection headers |
+| `text-heading-sm` | 1.25rem (20px) | 1.35 | 0 | Small card titles, nav brand, accordion questions |
+
+### Body — Paragraph-level typography (sans-serif, highly readable)
+
+| Token | Size | Line-Height | Letter-Spacing | Use Case |
+|-------|------|-------------|----------------|----------|
+| `text-body-lg` | 1.125rem (18px) | 1.6 | 0 | Hero subtitle, prominent lead paragraphs |
+| `text-body-md` | 1rem (16px) | 1.6 | 0 | Standard body text, descriptions |
+| `text-body-sm` | 0.875rem (14px) | 1.55 | 0 | Secondary/supporting text, metadata |
+
+### Caption — Smallest utility (sans-serif)
+
+| Token | Size | Line-Height | Letter-Spacing | Use Case |
+|-------|------|-------------|----------------|----------|
+| `text-caption` | 0.75rem (12px) | 1.5 | 0.05em | Labels, badges, form labels, legal text |
+
+## Vertical Rhythm
+
+- All line-heights are set explicitly per token (never inherit browser defaults).
+- Body text uses a generous 1.6 line-height for comfortable reading of longer passages.
+- Display and heading text uses tighter line-heights (0.95–1.35) to create a premium, editorial feel — the larger the text, the tighter the line-height.
+- Negative letter-spacing is applied to display and heading tokens (tighter spacing at larger sizes) and removed at body sizes for maximum readability.
+- When using heading tokens, apply `mb-4` (1rem / 16px) or `mb-6` (1.5rem / 24px) margin below to maintain rhythm. The smaller the heading, the smaller the margin.
+
+## Responsive Pattern
+
+For page titles and major section headers, use the following responsive pattern to create a dramatic size jump from mobile to desktop:
+
+```jsx
+className="font-serif text-heading-lg md:text-display-md"
+```
+
+- Mobile: `text-heading-lg` = 36px (serif, semibold)
+- Desktop (md+): `text-display-md` = 56px (serif, regular — let size speak)
+
+This replaces the previous `text-heading-lg md:text-heading-xl` pattern for a more dramatic responsive transition.
+
+## Font Sizes Deprecated
+
+The following classes have been removed from the configuration (no longer in active use):
+
+- ~~`text-heading-xl`~~ — previously used only as `md:text-heading-xl` responsive variant. Replaced by `md:text-display-md` for a more dramatic desktop upgrade.
+
+## Implementation Constraints
+
+- All typography uses Tailwind CSS utility classes only — no inline styles or CSS-in-JS.
+- Use `font-serif` for Cormorant Garamond, `font-sans` for Inter.
+- Apply `text-balance` class to multi-line headings for optimal line wrapping.
+- Maintain WCAG AA contrast ratios at all font sizes — see Color System for accessible pairings.
+- Reference this scale as the single source of truth. Do not create ad-hoc font sizes.
 
 ---
 

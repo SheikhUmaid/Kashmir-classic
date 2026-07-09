@@ -2,6 +2,7 @@ import { useState, useEffect } from 'react';
 import { Link, useLocation } from 'react-router-dom';
 import { cn } from '../utils/helpers';
 import Button from './Button';
+import Logo from './Logo';
 
 const navItems = [
   { label: 'Home', href: '/' },
@@ -61,14 +62,20 @@ export default function Navbar() {
             to="/"
             className="flex items-center gap-3 group"
           >
-            <div className="w-10 h-10 rounded-full bg-primary-700 flex items-center justify-center transition-transform duration-300 group-hover:scale-105">
-              <span className="text-accent-400 font-serif text-lg font-bold">K</span>
+            <div className="h-12 w-12 md:h-14 md:w-14 transition-transform duration-300 group-hover:scale-105">
+              <Logo dark={!isScrolled} />
             </div>
             <div className="hidden sm:block">
-              <span className="font-serif text-heading-sm text-primary-800 block leading-tight">
-                Classic Kashmir
+              <span className={cn(
+                'font-serif text-heading-sm block leading-tight transition-colors duration-500',
+                isScrolled ? 'text-primary-800' : 'text-light-50'
+              )}>
+                KASHFUR
               </span>
-              <span className="text-caption text-fur-500 tracking-widest uppercase">
+              <span className={cn(
+                'text-caption tracking-widest uppercase transition-colors duration-500',
+                isScrolled ? 'text-fur-500' : 'text-fur-300'
+              )}>
                 Winter Caps
               </span>
             </div>
@@ -83,13 +90,20 @@ export default function Navbar() {
                 className={cn(
                   'relative px-4 py-2 text-body-sm font-medium tracking-wide transition-colors duration-200 rounded-soft',
                   isActive(item.href)
-                    ? 'text-primary-700'
-                    : 'text-fur-600 hover:text-primary-600'
+                    ? isScrolled
+                      ? 'text-primary-700'
+                      : 'text-accent-400'
+                    : isScrolled
+                      ? 'text-fur-600 hover:text-primary-600'
+                      : 'text-fur-300 hover:text-light-50'
                 )}
               >
                 {item.label}
                 {isActive(item.href) && (
-                  <span className="absolute bottom-0 left-4 right-4 h-0.5 bg-accent-500 rounded-full" />
+                  <span className={cn(
+                    'absolute bottom-0 left-4 right-0.5 h-0.5 rounded-full transition-colors duration-200',
+                    isScrolled ? 'bg-accent-500' : 'bg-accent-400'
+                  )} />
                 )}
               </Link>
             ))}

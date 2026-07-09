@@ -28,7 +28,7 @@ export default function Collection() {
               <span className="text-caption text-accent-600 tracking-[0.25em] uppercase block mb-4">
                 Our Collection
               </span>
-              <h1 className="font-serif text-heading-lg md:text-heading-xl text-primary-900 mb-4 text-balance">
+              <h1 className="font-serif text-heading-lg md:text-display-md text-primary-900 mb-4 text-balance">
                 Explore Premium Winter Caps
               </h1>
               <p className="max-w-2xl mx-auto text-body-md text-fur-600">
@@ -47,7 +47,7 @@ export default function Collection() {
                   className={`px-6 py-2.5 rounded-full text-body-sm font-medium tracking-wide transition-all duration-300 capitalize ${
                     activeCategory === cat
                       ? 'bg-primary-700 text-light-50 shadow-soft'
-                      : 'bg-white text-fur-600 border border-fur-200 hover:border-primary-300 hover:text-primary-700'
+                      : 'bg-white text-fur-700 border border-fur-300 hover:border-primary-400 hover:text-primary-700'
                   }`}
                 >
                   {cat === 'bluetooth' ? 'Bluetooth Edition' : cat}

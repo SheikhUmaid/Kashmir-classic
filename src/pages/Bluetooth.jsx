@@ -81,7 +81,7 @@ export default function Bluetooth() {
               <span className="text-caption text-accent-400 tracking-[0.3em] uppercase block mb-4">
                 Bluetooth Edition
               </span>
-              <h1 className="font-serif text-heading-lg md:text-heading-xl text-light-50 mb-6 text-balance">
+              <h1 className="font-serif text-heading-lg md:text-display-md text-light-50 mb-6 text-balance">
                 Where Tradition Meets Innovation
               </h1>
               <p className="text-body-lg text-fur-300 leading-relaxed">
@@ -99,7 +99,7 @@ export default function Bluetooth() {
           <ScrollReveal animation="up">
             <div className="text-center mb-16">
               <h2 className="font-serif text-heading-lg text-primary-900 mb-4">Advanced Features</h2>
-              <p className="max-w-2xl mx-auto text-body-md text-fur-600">
+              <p className="max-w-2xl mx-auto text-body-md text-fur-700">
                 Thoughtfully designed to enhance your daily experience without compromising tradition.
               </p>
             </div>
@@ -113,7 +113,7 @@ export default function Bluetooth() {
                     {feature.icon}
                   </div>
                   <h3 className="font-serif text-heading-sm text-primary-800 mb-2">{feature.title}</h3>
-                  <p className="text-body-sm text-fur-600">{feature.description}</p>
+                  <p className="text-body-sm text-fur-700">{feature.description}</p>
                 </div>
               </ScrollReveal>
             ))}
@@ -127,7 +127,7 @@ export default function Bluetooth() {
           <ScrollReveal animation="up">
             <div className="text-center mb-16">
               <h2 className="font-serif text-heading-lg text-primary-900 mb-4">Bluetooth Collection</h2>
-              <p className="max-w-2xl mx-auto text-body-md text-fur-600">
+              <p className="max-w-2xl mx-auto text-body-md text-fur-700">
                 Explore our Bluetooth-enabled caps, where tradition and technology unite.
               </p>
             </div>

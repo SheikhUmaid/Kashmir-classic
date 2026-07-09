@@ -32,7 +32,7 @@ export default function Accordion({ items, className = '' }) {
               </span>
               <svg
                 className={cn(
-                  'w-5 h-5 flex-shrink-0 text-primary-400 transition-transform duration-300',
+                  'w-5 h-5 flex-shrink-0 text-primary-600 transition-transform duration-300',
                   isOpen && 'rotate-45'
                 )}
                 fill="none"

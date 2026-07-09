@@ -54,11 +54,11 @@ export default function Craftsmanship() {
               <span className="text-caption text-accent-400 tracking-[0.3em] uppercase block mb-4">
                 Craftsmanship
               </span>
-              <h1 className="font-serif text-heading-lg md:text-heading-xl text-light-50 mb-6 text-balance">
+              <h1 className="font-serif text-heading-lg md:text-display-md text-light-50 mb-6 text-balance">
                 The Art of Cap Making
               </h1>
               <p className="text-body-lg text-fur-300 leading-relaxed">
-                Discover the meticulous process behind every Classic Kashmir cap — a journey of skill, 
+                Discover the meticulous process behind every KASHFUR cap — a journey of skill,
                 patience, and dedication that transforms raw materials into wearable art.
               </p>
             </div>
@@ -87,7 +87,7 @@ export default function Craftsmanship() {
                       {step.number}
                     </span>
                     <h3 className="font-serif text-heading-md text-primary-800 mb-4">{step.title}</h3>
-                    <p className="text-body-md text-fur-600 leading-relaxed">{step.description}</p>
+                    <p className="text-body-md text-fur-700 leading-relaxed">{step.description}</p>
                   </div>
                 </div>
               </ScrollReveal>
@@ -102,8 +102,8 @@ export default function Craftsmanship() {
           <div className="max-w-3xl mx-auto text-center">
             <h2 className="font-serif text-heading-lg text-light-50 mb-4">A Living Tradition</h2>
             <p className="text-body-lg text-fur-300 mb-8 leading-relaxed">
-              These techniques have been passed down through generations of Kashmiri artisans, 
-              preserving a cultural heritage that spans centuries. When you wear a Classic Kashmir cap, 
+              These techniques have been passed down through generations of Kashmiri artisans,
+              preserving a cultural heritage that spans centuries. When you wear a KASHFUR cap,
               you carry this legacy with you.
             </p>
             <Link to="/heritage">
