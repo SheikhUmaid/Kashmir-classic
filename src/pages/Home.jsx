@@ -1,5 +1,6 @@
 import Hero from '../sections/Hero';
 import FeaturedCollection from '../sections/FeaturedCollection';
+import VideoScrollSection from '../sections/VideoScrollSection';
 import BluetoothSection from '../sections/BluetoothSection';
 import HeritageSection from '../sections/HeritageSection';
 import WhyChoose from '../sections/WhyChoose';
@@ -13,6 +14,7 @@ export default function Home() {
     <>
       <Hero />
       <FeaturedCollection limit={3} />
+      <VideoScrollSection />
       <BluetoothSection />
       <HeritageSection />
       <WhyChoose />
